@@ -1,0 +1,64 @@
+/* Fondo general */
+body {
+    background: linear-gradient(135deg, #1f2937, #111827);
+    min-height: 100vh;
+    color: #f9fafb;
+}
+
+/* Contenedor principal */
+.container {
+    background-color: #1f2937;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.4);
+}
+
+/* Títulos */
+h2, h3 {
+    font-weight: bold;
+    color: #facc15;
+}
+
+/* Tabla personalizada */
+table {
+    background-color: #111827;
+    color: white;
+}
+
+/* Botones personalizados */
+.btn-primary {
+    background-color: #2563eb;
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #1d4ed8;
+}
+
+.btn-success {
+    background-color: #16a34a;
+    border: none;
+}
+
+.btn-danger {
+    background-color: #dc2626;
+    border: none;
+}
+
+/* Formularios */
+input, textarea, select {
+    background-color: #374151 !important;
+    color: white !important;
+    border: 1px solid #4b5563 !important;
+}
+
+input:focus, textarea:focus, select:focus {
+    border: 1px solid #facc15 !important;
+    box-shadow: none !important;
+}
+
+/* Badges prioridad */
+.badge {
+    font-size: 0.9rem;
+    padding: 6px 10px;
+}
